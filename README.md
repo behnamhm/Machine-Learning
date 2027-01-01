@@ -1,8 +1,7 @@
 # Machine Learning
 
-A personal learning repository containing notes, Jupyter notebooks, datasets, and practical exercises completed while following a machine learning course.
+A personal learning repository containing notes, Jupyter notebooks, datasets, and practical exercises for machine learning.
 
-The goal of this repository is to build a solid foundation in machine learning by studying the concepts and implementing the algorithms step by step in Python.
 
 ## Topics Covered
 
