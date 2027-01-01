@@ -85,4 +85,4 @@ This repository is a work in progress. New notebooks, exercises, and topics will
 
 ---
 
-**Note:** This repository is for educational purposes. The notebooks are course-based learning exercises and personal practice, not a collection of production-ready machine learning projects.
+**Note:** This repository is for educational purposes. The notebooks are for learning exercises and personal practice, not a collection of production-ready machine learning projects.
